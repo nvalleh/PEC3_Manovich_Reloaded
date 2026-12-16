@@ -1,5 +1,4 @@
 # PEC3_Manovich_Reloaded
-# PEC3 – Manovich Reloaded
 
 ## Hibridación de medios y evolución del software
 
