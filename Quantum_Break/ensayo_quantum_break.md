@@ -5,7 +5,7 @@ Lanzado en 2016 por Remedy Entertainment, *Quantum Break* es un videojuego que p
 
 El juego está dividido en cinco actos protagonizados principalmente por Jack Joyce, entre los cuales se intercalan cuatro episodios de una serie de acción real. Mientras que el videojuego presenta los acontecimientos desde la perspectiva del protagonista, los episodios muestran principalmente lo que sucede desde el punto de vista de los antagonistas. Además, al final de determinados actos, el jugador debe tomar decisiones que modifican el desarrollo de los episodios posteriores. De esta manera, existen diferentes versiones de algunos acontecimientos dependiendo de las elecciones realizadas durante la partida (Xbox Wire, 2015; Xbox Wire, 2016).
 
-![Escena de acción real de Quantum Break](quantum_break_live_action.jpg)
+![Escena de acción real de Quantum Break](quantum_break_live_action.png)
 
 Desde la perspectiva de Lev Manovich, podemos analizar *Quantum Break* como un ejemplo de hibridación de medios. En el capítulo 3 de *El software toma el mando*, el autor diferencia la multimedia de la hibridación. Mientras que en la multimedia los diferentes medios pueden convivir sin modificar necesariamente sus características, en la hibridación sus lenguajes y técnicas se combinan e interactúan para generar nuevas formas de expresión (Manovich, 2013, cap. 3).
 
