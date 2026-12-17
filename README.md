@@ -3,7 +3,7 @@
 ## Hibridación de medios y evolución del software
 
 **Autor:** Nicolás Valle Hoyo  
-**Asignatura:** [Nombre de la asignatura]  
+**Asignatura:** Cultura Digital  
 **Universitat Oberta de Catalunya (UOC)**  
 **Año académico:** 2026-2027
 
